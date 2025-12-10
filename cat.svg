@@ -1,0 +1,19 @@
+<svg width="400" height="600" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg">
+<path d="M200 230 C140 260 135 350 150 420 C165 500 185 540 200 560 C215 540 235 500 250 420 C265 350 260 260 200 230Z" fill="#000"/>
+<path d="M170 420 C160 460 165 500 175 520 C185 500 185 460 190 420Z" fill="#000"/>
+<path d="M210 420 C215 460 215 500 225 520 C235 500 240 460 230 420Z" fill="#000"/>
+<path d="M200 160 C145 160 130 200 135 245 C140 290 165 315 200 315 C235 315 260 290 265 245 C270 200 255 160 200 160Z" fill="#000"/>
+<path d="M155 170 L125 130 L170 150 Z" fill="#000"/>
+<path d="M245 170 L275 130 L230 150 Z" fill="#000"/>
+<polygon points="170,235 185,210 200,235 185,255" fill="#c6ff00"/>
+<polygon points="230,235 215,210 200,235 215,255" fill="#c6ff00"/>
+<ellipse cx="200" cy="265" rx="9" ry="6" fill="#f5d0b5"/>
+<path d="M185 280 Q200 295 215 280" stroke="#fff" stroke-width="4" fill="none"/>
+<line x1="160" y1="260" x2="115" y2="245" stroke="#fff" stroke-width="4"/>
+<line x1="160" y1="275" x2="115" y2="275" stroke="#fff" stroke-width="4"/>
+<line x1="160" y1="290" x2="115" y2="305" stroke="#fff" stroke-width="4"/>
+<line x1="240" y1="260" x2="285" y2="245" stroke="#fff" stroke-width="4"/>
+<line x1="240" y1="275" x2="285" y2="275" stroke="#fff" stroke-width="4"/>
+<line x1="240" y1="290" x2="285" y2="305" stroke="#fff" stroke-width="4"/>
+<path d="M260 360 C330 380 345 450 280 480 C230 505 260 540 315 560 C380 590 390 500 330 450 C390 420 360 330 260 340" stroke="#000" stroke-width="25" fill="none" stroke-linecap="round"/>
+</svg>

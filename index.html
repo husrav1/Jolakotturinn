@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jólakötturinn</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="container">
+<ul><li><strong>Jólakötturinn</strong></li></ul>
+<ul>
+<li><a href="#tafla">Tafla</a></li>
+<li><a href="#form">Skráning</a></li>
+<li></li>
+<li><a href="#" id="popupBtn">Popup</a></li>
+<li><a href="https://instagram.com">📸</a></li>
+<li><a href="https://youtube.com">▶️</a></li>
+</ul>
+</nav>
+
+<marquee class="days">🎄 28 dagar til jóla! 🎄</marquee>
+
+<main class="container">
+<section class="center">
+<img src="cat.svg" class="cat">
+<h1>Jólakötturinn</h1>
+<p>Taktu þátt í skemmtilegum leik með jólakettinum.</p>
+</section>
+
+<section>
+<h3>Myndasýning</h3>
+<img id="slide" class="slide" src="img1.jpg">
+</section>
+
+<section id="tafla">
+<h3>Dagskrá</h3>
+<table>
+<thead><tr><th>Tími</th><th>Atburður</th></tr></thead>
+<tbody>
+<tr><td>12:00</td><td>Opnun</td></tr>
+<tr><td>13:00</td><td>Leikir</td></tr>
+<tr><td>15:00</td><td>Kaffi</td></tr>
+</tbody>
+</table>
+</section>
+
+<section id="form">
+<h3>Skráning</h3>
+<form>
+<label>Nafn<input type="text"></label>
+<label>Email<input type="email"></label>
+<select>
+<option>Leikur 1</option>
+<option>Leikur 2</option>
+</select>
+<label>Skilaboð<textarea></textarea></label>
+<button type="button">Senda</button>
+</form>
+</section>
+</main>
+
+<div id="popup" class="popup hidden">
+<article><h3>Popup</h3><p>Velkomin!</p><button id="closePopup">Loka</button></article>
+</div>
+
+<div class="snow"></div>
+
+<script src="script.js"></script>
+
+<div class="theme-toggle" onclick="toggleTheme()">🌙 / ☀️</div>
+<div id="snow"></div>
+
+<style>
+.theme-toggle {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background:#fff;
+  border-radius:20px;
+  padding:6px 12px;
+  cursor:pointer;
+  font-size:14px;
+  z-index:1000;
+}
+.dark { background:#111; color:#eee; }
+
+#snow {
+  position: fixed;
+  left:0; top:0;
+  width:100%; height:100%;
+  pointer-events:none;
+  overflow:hidden;
+  z-index:500;
+}
+.snowflake {
+  position:absolute;
+  top:-10px;
+  color:white;
+  font-size:1em;
+  animation: fall linear infinite;
+}
+@keyframes fall {
+  0% { transform: translateY(0); opacity:1; }
+  100% { transform: translateY(100vh); opacity:0; }
+}
+</style>
+
+<script>
+function toggleTheme(){ document.body.classList.toggle('dark'); }
+function createSnow() {
+  const snow = document.getElementById('snow');
+  for (let i=0;i<60;i++){
+    let flake = document.createElement('div');
+    flake.className='snowflake';
+    flake.innerHTML='❄';
+    flake.style.left=Math.random()*100+'vw';
+    flake.style.animationDuration=(4+Math.random()*6)+'s';
+    flake.style.fontSize=(10+Math.random()*20)+'px';
+    snow.appendChild(flake);
+  }
+}
+createSnow();
+</script>
+
+
+<section id="dagskra">
+  <h2>Dagskrá</h2>
+  <table class="program">
+    <tr><th>Tími</th><th>Viðburður</th></tr>
+    <tr><td>12:00</td><td>Opnun og móttaka gesta</td></tr>
+    <tr><td>13:00</td><td>Leikir með Jólakettinum</td></tr>
+    <tr><td>14:00</td><td>Kaffipási</td></tr>
+    <tr><td>15:00</td><td>Myndataka og jólastemning</td></tr>
+  </table>
+</section>
+
+</body>
+</html>
